@@ -1,0 +1,1 @@
+To practise basic Linux commands for navigation, file manipulation and viewing file contents.

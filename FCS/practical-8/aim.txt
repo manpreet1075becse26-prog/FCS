@@ -1,0 +1,1 @@
+To understand version control and perform basic Git operations such as repository creation, staging, committing and viewing commit history.

@@ -1,0 +1,1 @@
+To practise command-line operations for file management, directory navigation, file viewing and obtaining command help.

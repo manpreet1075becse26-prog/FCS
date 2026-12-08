@@ -1,0 +1,1 @@
+To understand the GCC compiler, compile and execute a C program, inspect file timestamps and automate compilation using a Makefile.

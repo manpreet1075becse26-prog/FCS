@@ -1,0 +1,1 @@
+To study process creation and management in Linux using the fork(), exec() and wait() system calls.

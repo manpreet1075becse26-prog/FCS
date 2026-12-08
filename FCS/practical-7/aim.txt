@@ -1,0 +1,1 @@
+To examine memory usage in Linux and understand basic dynamic memory allocation.
